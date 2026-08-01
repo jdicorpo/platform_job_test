@@ -2,12 +2,12 @@
   "project": {
     "name": "platform_job_test",
     "type": "digital",
-    "user": "jeff-dicorpo",
+    "user": "jdicorpo",
     "version": "1",
     "user_project_wrapper_hash": "",
     "submission_state": "Draft",
     "github_repo_url": "https://github.com/jdicorpo/platform_job_test",
-    "platform_project_id": "81e71680-7e81-4311-8936-f0df00c33ad2",
+    "platform_project_id": "686fe854-7efe-428a-853d-6761ae04baac",
     "gpio_config": {
       "5": "13'h1808",
       "6": "13'h1808",
