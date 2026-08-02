@@ -1,0 +1,62 @@
+command:
+ /opt/riscv/bin//riscv32-unknown-elf-gcc   -I/tmp/tmpqkju3lej/repo/mgmt_core_wrapper/verilog/dv/firmware -I/tmp/tmpqkju3lej/repo/mgmt_core_wrapper/verilog/dv/firmware/APIs -I/tmp/tmpqkju3lej/repo/mgmt_core_wrapper/verilog/dv/generated  -I/tmp/tmpqkju3lej/repo/mgmt_core_wrapper/verilog/dv/ -I/tmp/tmpqkju3lej/repo/mgmt_core_wrapper/verilog/common -I/tmp/tmpqkju3lej/repo/verilog/dv/cocotb  -O2 -g -march=rv32i_zicsr -mabi=ilp32 -D__vexriscv__ -ffreestanding -nostdlib -Wl,-Bstatic,-T,/tmp/tmpqkju3lej/repo/verilog/dv/cocotb/sim/run_01_Aug_02_16_48_43/RTL-counter_la/linker_script.lds,--strip-debug  -o /tmp/tmpqkju3lej/repo/verilog/dv/cocotb/sim/hex_files//counter_la.elf /tmp/tmpqkju3lej/repo/mgmt_core_wrapper/verilog/dv/firmware/crt0_vex.S /tmp/tmpqkju3lej/repo/mgmt_core_wrapper/verilog/dv/firmware/isr.c /tmp/tmpqkju3lej/repo/verilog/dv/cocotb/user_proj_tests/counter_la/counter_la.c && /opt/riscv/bin//riscv32-unknown-elf-objdump -d -S /tmp/tmpqkju3lej/repo/verilog/dv/cocotb/sim/hex_files//counter_la.elf > /tmp/tmpqkju3lej/repo/verilog/dv/cocotb/sim/hex_files//counter_la.lst  && /opt/riscv/bin//riscv32-unknown-elf-objcopy -O verilog /tmp/tmpqkju3lej/repo/verilog/dv/cocotb/sim/hex_files//counter_la.elf /tmp/tmpqkju3lej/repo/verilog/dv/cocotb/sim/hex_files//counter_la.hex  && sed -ie "s/@10/@00/g" /tmp/tmpqkju3lej/repo/verilog/dv/cocotb/sim/hex_files//counter_la.hex
+
+------------------------------------------------------------
+In file included from /tmp/tmpqkju3lej/repo/mgmt_core_wrapper/verilog/dv/firmware/isr.c:8:
+/tmp/tmpqkju3lej/repo/mgmt_core_wrapper/verilog/dv/firmware/defs.h:273: warning: "reg_debug_2" redefined
+  273 | #define reg_debug_2 (*(volatile unsigned int*)(USER_SPACE_ADDR + USER_SPACE_SIZE))
+      |
+/tmp/tmpqkju3lej/repo/mgmt_core_wrapper/verilog/dv/firmware/defs.h:147: note: this is the location of the previous definition
+  147 | #define reg_debug_2 (*(volatile uint32_t*)0x300FFFFC)
+      |
+/tmp/tmpqkju3lej/repo/mgmt_core_wrapper/verilog/dv/firmware/defs.h:274: warning: "reg_debug_1" redefined
+  274 | #define reg_debug_1 (*(volatile unsigned int*)(USER_SPACE_ADDR + USER_SPACE_SIZE - 4))
+      |
+/tmp/tmpqkju3lej/repo/mgmt_core_wrapper/verilog/dv/firmware/defs.h:146: note: this is the location of the previous definition
+  146 | #define reg_debug_1 (*(volatile uint32_t*)0x300FFFF8)
+      |
+In file included from /tmp/tmpqkju3lej/repo/mgmt_core_wrapper/verilog/dv/firmware/APIs/firmware_apis.h:7,
+                 from /tmp/tmpqkju3lej/repo/verilog/dv/cocotb/user_proj_tests/counter_la/counter_la.c:16:
+/tmp/tmpqkju3lej/repo/mgmt_core_wrapper/verilog/dv/firmware/defs.h:273: warning: "reg_debug_2" redefined
+  273 | #define reg_debug_2 (*(volatile unsigned int*)(USER_SPACE_ADDR + USER_SPACE_SIZE))
+      |
+/tmp/tmpqkju3lej/repo/mgmt_core_wrapper/verilog/dv/firmware/defs.h:147: note: this is the location of the previous definition
+  147 | #define reg_debug_2 (*(volatile uint32_t*)0x300FFFFC)
+      |
+/tmp/tmpqkju3lej/repo/mgmt_core_wrapper/verilog/dv/firmware/defs.h:274: warning: "reg_debug_1" redefined
+  274 | #define reg_debug_1 (*(volatile unsigned int*)(USER_SPACE_ADDR + USER_SPACE_SIZE - 4))
+      |
+/tmp/tmpqkju3lej/repo/mgmt_core_wrapper/verilog/dv/firmware/defs.h:146: note: this is the location of the previous definition
+  146 | #define reg_debug_1 (*(volatile uint32_t*)0x300FFFF8)
+      |
+In file included from /tmp/tmpqkju3lej/repo/mgmt_core_wrapper/verilog/dv/firmware/APIs/firmware_apis.h:12:
+/tmp/tmpqkju3lej/repo/mgmt_core_wrapper/verilog/dv/firmware/APIs/gpios.h: In function 'GPIOs_writeLowHigh':
+/tmp/tmpqkju3lej/repo/mgmt_core_wrapper/verilog/dv/firmware/APIs/gpios.h:198:27: warning: left shift count >= width of type [-Wshift-count-overflow]
+  198 |     reg_mprj_datah = data <<32;
+      |                           ^~
+In file included from /tmp/tmpqkju3lej/repo/mgmt_core_wrapper/verilog/dv/firmware/APIs/firmware_apis.h:13:
+/tmp/tmpqkju3lej/repo/mgmt_core_wrapper/verilog/dv/firmware/APIs/timer0.h: In function 'timer0_configureOneShot':
+/tmp/tmpqkju3lej/repo/mgmt_core_wrapper/verilog/dv/firmware/APIs/timer0.h:15:9: warning: implicit declaration of function 'timer0_enable'; did you mean 'timer0_en_write'? [-Wimplicit-function-declaration]
+   15 |         timer0_enable(0); // disable
+      |         ^~~~~~~~~~~~~
+      |         timer0_en_write
+/tmp/tmpqkju3lej/repo/mgmt_core_wrapper/verilog/dv/firmware/APIs/timer0.h: At top level:
+/tmp/tmpqkju3lej/repo/mgmt_core_wrapper/verilog/dv/firmware/APIs/timer0.h:38:6: warning: conflicting types for 'timer0_enable'; have 'void(_Bool)'
+   38 | void timer0_enable(bool is_enable){
+      |      ^~~~~~~~~~~~~
+/tmp/tmpqkju3lej/repo/mgmt_core_wrapper/verilog/dv/firmware/APIs/timer0.h:15:9: note: previous implicit declaration of 'timer0_enable' with type 'void(_Bool)'
+   15 |         timer0_enable(0); // disable
+      |         ^~~~~~~~~~~~~
+In file included from /tmp/tmpqkju3lej/repo/mgmt_core_wrapper/verilog/dv/firmware/APIs/firmware_apis.h:14:
+/tmp/tmpqkju3lej/repo/mgmt_core_wrapper/verilog/dv/firmware/APIs/mgmt_gpio.h: In function 'ManagmentGpio_inputEnable':
+/tmp/tmpqkju3lej/repo/mgmt_core_wrapper/verilog/dv/firmware/APIs/mgmt_gpio.h:22:5: warning: implicit declaration of function 'dummyDelay' [-Wimplicit-function-declaration]
+   22 |     dummyDelay(1);
+      |     ^~~~~~~~~~
+/tmp/tmpqkju3lej/repo/mgmt_core_wrapper/verilog/dv/firmware/APIs/firmware_apis.h: At top level:
+/tmp/tmpqkju3lej/repo/mgmt_core_wrapper/verilog/dv/firmware/APIs/firmware_apis.h:91:6: warning: conflicting types for 'dummyDelay'; have 'void(int)'
+   91 | void dummyDelay(int num){
+      |      ^~~~~~~~~~
+/tmp/tmpqkju3lej/repo/mgmt_core_wrapper/verilog/dv/firmware/APIs/mgmt_gpio.h:22:5: note: previous implicit declaration of 'dummyDelay' with type 'void(int)'
+   22 |     dummyDelay(1);
+      |     ^~~~~~~~~~
+Pass: hex generation
