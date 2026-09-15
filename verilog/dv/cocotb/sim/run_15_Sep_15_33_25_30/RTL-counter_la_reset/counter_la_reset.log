@@ -1,0 +1,22 @@
+     0.00ns INFO     cocotb                              [caravel] start powering up
+   225.00ns INFO     cocotb                              [caravel] power up -> connect vdd
+   225.00ns INFO     cocotb                              [caravel] power up -> connect vcc
+   475.00ns INFO     cocotb                              [caravel] disable housekeeping SPI transmission
+   525.00ns INFO     cocotb                              [caravel] start resetting
+  1050.00ns INFO     cocotb                              [caravel] finish resetting
+  1325.00ns INFO     cocotb                             [TEST] Start counter_wb test
+  1325.00ns INFO     cocotb                              [caravel] release housekeeping SPI transmission
+1377125.00ns INFO     cocotb                             [TEST] finish configuration
+1403625.00ns INFO     cocotb                             [TEST] Reset asserted by la
+1404100.00ns INFO     cocotb                             [TEST] Reset deasserted by la
+1406600.00ns INFO     cocotb                             Test passed with (0)criticals (0)errors (0)warnings 
+1406600.00ns INFO     cocotb                             Cycles consumed = 56264 recommened timeout = 61891 cycles
+1406600.00ns INFO     cocotb.regression                  report_test.<locals>.wrapper_func passed
+1406600.00ns INFO     cocotb.regression                  *****************************************************************************************************************************************************
+                                                         ** TEST                                                                                         STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
+                                                         *****************************************************************************************************************************************************
+                                                         ** caravel_cocotb.interfaces.common_functions.test_functions.report_test.<locals>.wrapper_func   PASS     1406600.00          41.92      33558.10  **
+                                                         *****************************************************************************************************************************************************
+                                                         ** TESTS=1 PASS=1 FAIL=0 SKIP=0                                                                           1406600.00          42.04      33459.04  **
+                                                         *****************************************************************************************************************************************************
+                                                         

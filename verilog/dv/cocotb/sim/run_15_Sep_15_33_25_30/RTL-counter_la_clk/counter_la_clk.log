@@ -1,0 +1,20 @@
+     0.00ns INFO     cocotb                              [caravel] start powering up
+   225.00ns INFO     cocotb                              [caravel] power up -> connect vdd
+   225.00ns INFO     cocotb                              [caravel] power up -> connect vcc
+   475.00ns INFO     cocotb                              [caravel] disable housekeeping SPI transmission
+   525.00ns INFO     cocotb                              [caravel] start resetting
+  1050.00ns INFO     cocotb                              [caravel] finish resetting
+  1325.00ns INFO     cocotb                             [TEST] Start counter_wb test
+  1325.00ns INFO     cocotb                              [caravel] release housekeeping SPI transmission
+1403950.00ns INFO     cocotb                             [TEST] finish configuration
+1432725.00ns INFO     cocotb                             Test passed with (0)criticals (0)errors (0)warnings 
+1432725.00ns INFO     cocotb                             Cycles consumed = 57309 recommened timeout = 63040 cycles
+1432725.00ns INFO     cocotb.regression                  report_test.<locals>.wrapper_func passed
+1432725.00ns INFO     cocotb.regression                  *****************************************************************************************************************************************************
+                                                         ** TEST                                                                                         STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
+                                                         *****************************************************************************************************************************************************
+                                                         ** caravel_cocotb.interfaces.common_functions.test_functions.report_test.<locals>.wrapper_func   PASS     1432725.00          42.79      33486.05  **
+                                                         *****************************************************************************************************************************************************
+                                                         ** TESTS=1 PASS=1 FAIL=0 SKIP=0                                                                           1432725.00          42.90      33393.39  **
+                                                         *****************************************************************************************************************************************************
+                                                         
