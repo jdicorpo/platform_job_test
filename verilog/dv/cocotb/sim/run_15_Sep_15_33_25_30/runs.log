@@ -1,0 +1,8 @@
+Test                     status     start           end             duration      p/f      seed       
+RTL-counter_la           done       15:33:25(Tue)   15:34:12(Tue)   0:00:47.50    passed   1789486410
+RTL-counter_wb           done       15:34:12(Tue)   15:34:36(Tue)   0:00:23.61    passed   1789486454
+RTL-counter_la_reset     done       15:34:36(Tue)   15:35:20(Tue)   0:00:43.75    passed   1789486478
+RTL-counter_la_clk       done       15:35:20(Tue)   15:36:04(Tue)   0:00:44.58    passed   1789486521
+
+
+Total: passed (4)   failed (0)   unknown (0)   elapsed time (0:02:39.56)
