@@ -1,0 +1,5 @@
+command:
+cd /tmp/tmpvdork3no/repo/verilog/dv/cocotb/sim/run_15_Sep_14_42_34_91/RTL-compilation &&iverilog -g2012 -Ttyp  -DUSE_POWER_PINS -DUNIT_DELAY=#1 -DCOCOTB_SIM -DFUNCTIONAL -DWAVE_GEN -DIVERILOG -Dsky130 -DCPU_TYPE_VexRISC -DRUN_PATH=\"/tmp/tmpvdork3no/repo/verilog/dv/cocotb\" -DTAG=\"run_15_Sep_14_42_34_91\" -DUSER_PROJECT_ROOT=\"/tmp/tmpvdork3no/repo\" -DMCW_ROOT=\"/tmp/tmpvdork3no/repo/mgmt_core_wrapper\" -DCARAVEL_ROOT=\"/opt/caravel\" -DSIM_PATH=\"/tmp/tmpvdork3no/repo/verilog/dv/cocotb/sim/\" -DSIM=\"RTL\" -DTESTNAME=\"hello_world\" -DFTESTNAME=\"RTL-hello_world\" -DSIM_DIR=\"/tmp/tmpvdork3no/repo/verilog/dv/cocotb/sim/run_15_Sep_14_42_34_91\" -DCORNER_nom  -I /tmp/tmpvdork3no/repo/verilog/rtl -o /tmp/tmpvdork3no/repo/verilog/dv/cocotb/sim/run_15_Sep_14_42_34_91/RTL-compilation/sim.vvp -s caravel_top /opt/caravel/verilog/rtl/toplevel_cocotb.v
+
+------------------------------------------------------------
+/opt/caravel/verilog/rtl/caravel.v:236: warning: input port clock is coerced to inout.
