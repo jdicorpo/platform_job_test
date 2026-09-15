@@ -1,0 +1,40 @@
+#### Caravel repo info ####
+Repo: caravel  (https://github.com/https://github.com/chipfoundry/caravel )
+Branch name: commit e87b2decd78ec3de2cc9ed41a73e47b18bc49ef2
+Author: Marwan Abbas <67271180+marwaneltoukhy@users.noreply.github.com>
+Date:   Mon Feb 9 12:38:34 2026 +0200
+
+    Merge pull request #4 from chipfoundry/openframe_support
+    
+    Add conditional SPI flash instantiation
+
+
+#### Caravel Managment repo info ####
+Repo: caravel_mgmt_soc_litex  (https://github.com/https://github.com/chipfoundry/caravel_mgmt_soc_litex )
+Branch name: commit 503eda0790085712ffef7f4ad8934c7daed3237f
+Author: Jeff DiCorpo <42048757+jeffdi@users.noreply.github.com>
+Date:   Wed Jan 3 09:00:15 2024 -0800
+
+    Merge pull request #135 from efabless/update_c_apis
+    
+    Update c APIs to fix functions that doesn't work after optimization
+
+
+#### User repo info ####
+Repo: platform_job_test  (https://github.com/https://github.com/jdicorpo/platform_job_test )
+Branch name: main
+commit 435681ed44f715d19f3591ddd1729dd899d01d55
+Author: jdicorpo <jdicorpo@gmail.com>
+Date:   Sat Aug 1 08:41:07 2026 -0400
+
+    gpio config
+
+
+#### caravel-dynamic-sims repo info ####
+Repo: platform_job_test  (https://github.com/https://github.com/jdicorpo/platform_job_test )
+Branch name: main
+commit 435681ed44f715d19f3591ddd1729dd899d01d55
+Author: jdicorpo <jdicorpo@gmail.com>
+Date:   Sat Aug 1 08:41:07 2026 -0400
+
+    gpio config
